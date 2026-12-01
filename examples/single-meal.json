@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "a663b49b-51c3-44e6-809d-63a9f06ad317",
+  "meal": "Chicken and rice",
+  "timestamp": "2026-11-30T13:00:00-05:00",
+  "estimated": true,
+  "nutrition": {
+    "calories_kcal": 650,
+    "protein_g": 48,
+    "carbohydrates_g": 72,
+    "fat_g": 19,
+    "saturated_fat_g": 5,
+    "fiber_g": 4,
+    "sugar_g": 3,
+    "sodium_mg": 620,
+    "potassium_mg": 540,
+    "calcium_mg": 80,
+    "iron_mg": 2.5,
+    "magnesium_mg": 60,
+    "cholesterol_mg": 120
+  }
+}
